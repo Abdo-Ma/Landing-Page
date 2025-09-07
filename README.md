@@ -1,1 +1,1 @@
-#modern landing page with HTML , CSS only
+Modern landing page with dark mode by HTML CSS only
